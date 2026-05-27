@@ -1,0 +1,184 @@
+{
+    "users": [
+        {
+            "name": "Abubakar",
+            "user_name": "abu12",
+            "password": "12abu34",
+            "balance": 354002.0,
+            "physical_balance": 45998.0,
+            "time": "11:22:26",
+            "date": "2026-04-15"
+        },
+        {
+            "name": "ra",
+            "user_name": "pa12",
+            "password": "p1a2r3a4",
+            "balance": 1243.0,
+            "physical_balance": 118757.0,
+            "date": "2026-04-15",
+            "time": "12:06:38"
+        },
+        {
+            "name": "as",
+            "user_name": "we",
+            "password": "sdfg",
+            "balance": 6913.0,
+            "physical_balance": 116543.0,
+            "date": "2026-04-15",
+            "time": "12:08:18"
+        },
+        {
+            "name": "quasehchez",
+            "user_name": "quasen45",
+            "password": "@#$%)*&h*a%GJ",
+            "balance": 3579.0,
+            "physical_balance": 34564311.0,
+            "date": "2026-04-15",
+            "time": "12:11:48"
+        },
+        {
+            "name": "sef",
+            "user_name": "gyj",
+            "password": "asefdgfth",
+            "balance": 215590.0,
+            "physical_balance": 2130077.0,
+            "date": "2026-04-15",
+            "time": "12:13:48"
+        },
+        {
+            "name": "zsxdcfgv",
+            "user_name": "mkjnhbvcfdx",
+            "password": "zsxdcfgv",
+            "balance": 2690.0,
+            "physical_balance": 210766.0,
+            "date": "2026-04-15",
+            "time": "12:16:25"
+        },
+        {
+            "name": "asd",
+            "user_name": "sda",
+            "password": "ssda",
+            "balance": 3567.0,
+            "physical_balance": 341988.0,
+            "date": "2026-04-15",
+            "time": "22:37:24"
+        },
+        {
+            "name": "Hallema",
+            "user_name": "cutie18721Hallema",
+            "password": "789167819256888999101010",
+            "balance": 7123.0,
+            "physical_balance": 1877.0,
+            "date": "2026-04-16",
+            "time": "18:45:07"
+        },
+        {
+            "name": "quait",
+            "user_name": "qwaiut12",
+            "password": "12^&*%$^Y&*Y&",
+            "balance": 13160.0,
+            "physical_balance": 106840.0,
+            "date": "2026-04-17",
+            "time": "10:16:33"
+        },
+        {
+            "name": "wall12ha",
+            "user_name": "12wallah34",
+            "password": 2300.0,
+            "balance": 47700.0,
+            "physical_balance": "2026-04-17",
+            "date": "15:59:44",
+            "time": null
+        },
+        {
+            "name": "paris12",
+            "user_name": "12paris34",
+            "password": 20000.0,
+            "balance": 40000.0,
+            "physical_balance": "2026-04-17",
+            "date": "16:03:04",
+            "time": null
+        },
+        {
+            "name": "parisq12",
+            "user_name": "12parisq34",
+            "password": 12000.0,
+            "balance": 23000.0,
+            "physical_balance": "2026-04-17",
+            "date": "16:05:47",
+            "time": null
+        },
+        {
+            "name": "son",
+            "user_name": "kakarot",
+            "password": 12000.0,
+            "balance": 22000.0,
+            "physical_balance": "2026-04-17",
+            "date": "16:24:12",
+            "time": null
+        },
+        {
+            "name": "qwer12",
+            "user_name": "12qwer34",
+            "password": 12000.0,
+            "balance": 18000.0,
+            "physical_balance": "2026-04-17",
+            "date": "16:29:07",
+            "time": null
+        },
+        {
+            "name": "12jker",
+            "user_name": "12jker34",
+            "password": 345.0,
+            "balance": 249655.0,
+            "physical_balance": "2026-04-17",
+            "date": "16:30:41",
+            "time": null
+        },
+        {
+            "name": "12qawse",
+            "user_name": "12qawse34",
+            "password": 123.0,
+            "balance": 44877.0,
+            "physical_balance": "2026-04-17",
+            "date": "16:32:46",
+            "time": null
+        },
+        {
+            "name": "warda",
+            "user_name": "12warda",
+            "password": "12warda34",
+            "balance": 12000.0,
+            "physical_balance": 33000.0,
+            "date": "2026-04-18",
+            "time": "00:15:57"
+        },
+        {
+            "name": "3",
+            "user_name": "2",
+            "password": "4",
+            "balance": 1.0,
+            "physical_balance": 2,
+            "date": "2026-04-22",
+            "time": "15:48:44"
+        },
+        {
+            "name": "moiz",
+            "user_name": "moiz_ahmed",
+            "password": "moi#$%Z6h8",
+            "balance": 65000.0,
+            "physical_balance": 35000.0,
+            "date": "2026-04-22",
+            "time": "16:44:17"
+        },
+        {
+            "name": "shah",
+            "user_name": "shah12",
+            "password": "12shah34",
+            "balance": 11989.0,
+            "physical_balance": 23011.0,
+            "date": "2026-04-23",
+            "time": "09:39:37"
+        }
+    ]
+}
